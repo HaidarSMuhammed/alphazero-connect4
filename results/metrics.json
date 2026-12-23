@@ -1,0 +1,1021 @@
+{
+ "config": {
+  "train_minutes": 180.0,
+  "iterations": 60,
+  "games": 512,
+  "sims": 100,
+  "temp_plies": 10,
+  "channels": 48,
+  "blocks": 4,
+  "batch": 256,
+  "reuse": 4.0,
+  "window": 10,
+  "lr": 0.002,
+  "workers": 4,
+  "solver_nodes": 3000000,
+  "probes": 9,
+  "probe_positions": 100,
+  "probe_sims": 50,
+  "probe_openings": 50,
+  "test_positions": 400,
+  "test_sims": [
+   25,
+   100,
+   400
+  ],
+  "mcts_sims": [
+   100,
+   400,
+   1600
+  ],
+  "match_openings": 100,
+  "seed": 0,
+  "resume": false
+ },
+ "parameters": 195568,
+ "training": [
+  {
+   "iteration": 1,
+   "games": 512,
+   "positions": 11893,
+   "policy_loss": 1.847645379401542,
+   "value_loss": 0.2360397873698054,
+   "minutes": 4.055935215950012
+  },
+  {
+   "iteration": 2,
+   "games": 1024,
+   "positions": 12927,
+   "policy_loss": 1.7355819228869767,
+   "value_loss": 0.20701141440453222,
+   "minutes": 8.417405192057291
+  },
+  {
+   "iteration": 3,
+   "games": 1536,
+   "positions": 13674,
+   "policy_loss": 1.6607415883194112,
+   "value_loss": 0.19535461669796508,
+   "minutes": 12.973073697090149
+  },
+  {
+   "iteration": 4,
+   "games": 2048,
+   "positions": 14291,
+   "policy_loss": 1.5435451531089475,
+   "value_loss": 0.1864833549132796,
+   "minutes": 17.770886154969535
+  },
+  {
+   "iteration": 5,
+   "games": 2560,
+   "positions": 14809,
+   "policy_loss": 1.4163389216253768,
+   "value_loss": 0.16718647438726383,
+   "minutes": 22.839953009287516
+  },
+  {
+   "iteration": 6,
+   "games": 3072,
+   "positions": 15621,
+   "policy_loss": 1.369668623951615,
+   "value_loss": 0.15558936129339407,
+   "minutes": 28.165441620349885
+  },
+  {
+   "iteration": 7,
+   "games": 3584,
+   "positions": 15521,
+   "policy_loss": 1.2943868267634684,
+   "value_loss": 0.15152425026474906,
+   "minutes": 33.472947522004446
+  },
+  {
+   "iteration": 8,
+   "games": 4096,
+   "positions": 15367,
+   "policy_loss": 1.2192746197183928,
+   "value_loss": 0.14130636981378,
+   "minutes": 38.74378262360891
+  },
+  {
+   "iteration": 9,
+   "games": 4608,
+   "positions": 15575,
+   "policy_loss": 1.2007831943378526,
+   "value_loss": 0.13502399485420297,
+   "minutes": 44.08427786429723
+  },
+  {
+   "iteration": 10,
+   "games": 5120,
+   "positions": 15397,
+   "policy_loss": 1.1683277467886606,
+   "value_loss": 0.13427321882918478,
+   "minutes": 49.299943804740906
+  },
+  {
+   "iteration": 11,
+   "games": 5632,
+   "positions": 15194,
+   "policy_loss": 1.1363881554784654,
+   "value_loss": 0.13394008014146788,
+   "minutes": 54.36089150508245
+  },
+  {
+   "iteration": 12,
+   "games": 6144,
+   "positions": 15794,
+   "policy_loss": 1.1251247864428575,
+   "value_loss": 0.13247555391332969,
+   "minutes": 59.72585163911184
+  },
+  {
+   "iteration": 13,
+   "games": 6656,
+   "positions": 15141,
+   "policy_loss": 1.1008794439041008,
+   "value_loss": 0.12864602612868203,
+   "minutes": 64.84260955254237
+  },
+  {
+   "iteration": 14,
+   "games": 7168,
+   "positions": 16465,
+   "policy_loss": 1.0761919749849964,
+   "value_loss": 0.12785174448318518,
+   "minutes": 70.27726519902548
+  },
+  {
+   "iteration": 15,
+   "games": 7680,
+   "positions": 16800,
+   "policy_loss": 1.0657132308901722,
+   "value_loss": 0.12234837371315666,
+   "minutes": 75.93206187884013
+  },
+  {
+   "iteration": 16,
+   "games": 8192,
+   "positions": 16636,
+   "policy_loss": 1.0381607565180215,
+   "value_loss": 0.1249570873023,
+   "minutes": 81.59225358168284
+  },
+  {
+   "iteration": 17,
+   "games": 8704,
+   "positions": 16350,
+   "policy_loss": 1.0263580941686443,
+   "value_loss": 0.12321092343213512,
+   "minutes": 87.61187627315522
+  },
+  {
+   "iteration": 18,
+   "games": 9216,
+   "positions": 16607,
+   "policy_loss": 1.0145219456274996,
+   "value_loss": 0.11902281167309256,
+   "minutes": 93.20694083770117
+  },
+  {
+   "iteration": 19,
+   "games": 9728,
+   "positions": 16621,
+   "policy_loss": 1.0029993973183355,
+   "value_loss": 0.11846729868512357,
+   "minutes": 98.83637710809708
+  },
+  {
+   "iteration": 20,
+   "games": 10240,
+   "positions": 16490,
+   "policy_loss": 0.9892859312810787,
+   "value_loss": 0.11823222681822015,
+   "minutes": 104.37946439981461
+  },
+  {
+   "iteration": 21,
+   "games": 10752,
+   "positions": 15652,
+   "policy_loss": 0.971649056331056,
+   "value_loss": 0.10932321376243576,
+   "minutes": 109.5793575445811
+  },
+  {
+   "iteration": 22,
+   "games": 11264,
+   "positions": 15679,
+   "policy_loss": 0.9655093172046004,
+   "value_loss": 0.11130947659372306,
+   "minutes": 114.78855469226838
+  },
+  {
+   "iteration": 23,
+   "games": 11776,
+   "positions": 16192,
+   "policy_loss": 0.96096835871459,
+   "value_loss": 0.11407537160536989,
+   "minutes": 120.29819577137629
+  },
+  {
+   "iteration": 24,
+   "games": 12288,
+   "positions": 16492,
+   "policy_loss": 0.9604216025497199,
+   "value_loss": 0.11041155622742983,
+   "minutes": 125.88118951718012
+  },
+  {
+   "iteration": 25,
+   "games": 12800,
+   "positions": 16424,
+   "policy_loss": 0.948567028157413,
+   "value_loss": 0.11099798578652553,
+   "minutes": 131.40010316371917
+  },
+  {
+   "iteration": 26,
+   "games": 13312,
+   "positions": 16631,
+   "policy_loss": 0.9538378441655958,
+   "value_loss": 0.10724637038919456,
+   "minutes": 136.75289411147435
+  },
+  {
+   "iteration": 27,
+   "games": 13824,
+   "positions": 16964,
+   "policy_loss": 0.9413122599979616,
+   "value_loss": 0.10604716876767717,
+   "minutes": 142.40121394395828
+  },
+  {
+   "iteration": 28,
+   "games": 14336,
+   "positions": 16547,
+   "policy_loss": 0.9351873598819556,
+   "value_loss": 0.10765023515090462,
+   "minutes": 147.80812533696493
+  },
+  {
+   "iteration": 29,
+   "games": 14848,
+   "positions": 15856,
+   "policy_loss": 0.9308269740598887,
+   "value_loss": 0.10273068039282131,
+   "minutes": 153.12130454381307
+  },
+  {
+   "iteration": 30,
+   "games": 15360,
+   "positions": 16213,
+   "policy_loss": 0.922555766322396,
+   "value_loss": 0.09747051886419063,
+   "minutes": 158.592626229922
+  },
+  {
+   "iteration": 31,
+   "games": 15872,
+   "positions": 16857,
+   "policy_loss": 0.9152541908474476,
+   "value_loss": 0.09261148197739297,
+   "minutes": 164.15503043731053
+  },
+  {
+   "iteration": 32,
+   "games": 16384,
+   "positions": 16449,
+   "policy_loss": 0.9163448198296217,
+   "value_loss": 0.08968620625567343,
+   "minutes": 169.62722500562668
+  },
+  {
+   "iteration": 33,
+   "games": 16896,
+   "positions": 15898,
+   "policy_loss": 0.9071128334729902,
+   "value_loss": 0.0871686221460902,
+   "minutes": 174.95566966136298
+  },
+  {
+   "iteration": 34,
+   "games": 17408,
+   "positions": 15777,
+   "policy_loss": 0.908061877741077,
+   "value_loss": 0.08600575431454473,
+   "minutes": 180.29066217343012
+  }
+ ],
+ "over_iterations": [
+  {
+   "iteration": 0,
+   "games": 0,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.352112676056338,
+    "value_mae": 0.9346581235275431
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.7887323943661971,
+    "value_mae": 0.5985087086796815
+   },
+   "vs_alphabeta4": {
+    "score": 0.07,
+    "ci95": [
+     0.025,
+     0.12
+    ],
+    "wins": 6,
+    "draws": 2,
+    "losses": 92
+   }
+  },
+  {
+   "iteration": 4,
+   "games": 2048,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.7253521126760564,
+    "value_mae": 0.7558641828547263
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.9366197183098591,
+    "value_mae": 0.43795137500895537
+   },
+   "vs_alphabeta4": {
+    "score": 0.54,
+    "ci95": [
+     0.455,
+     0.62
+    ],
+    "wins": 46,
+    "draws": 16,
+    "losses": 38
+   }
+  },
+  {
+   "iteration": 8,
+   "games": 4096,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.795774647887324,
+    "value_mae": 0.5611165516757233
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.9647887323943662,
+    "value_mae": 0.3191997980730513
+   },
+   "vs_alphabeta4": {
+    "score": 0.695,
+    "ci95": [
+     0.625,
+     0.765
+    ],
+    "wins": 64,
+    "draws": 11,
+    "losses": 25
+   }
+  },
+  {
+   "iteration": 13,
+   "games": 6656,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.8169014084507042,
+    "value_mae": 0.6026457889546183
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.9788732394366197,
+    "value_mae": 0.29840629291562837
+   },
+   "vs_alphabeta4": {
+    "score": 0.74,
+    "ci95": [
+     0.65,
+     0.825
+    ],
+    "wins": 71,
+    "draws": 6,
+    "losses": 23
+   }
+  },
+  {
+   "iteration": 17,
+   "games": 8704,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.8169014084507042,
+    "value_mae": 0.5051709657345536
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.9577464788732394,
+    "value_mae": 0.2353848626007922
+   },
+   "vs_alphabeta4": {
+    "score": 0.785,
+    "ci95": [
+     0.71,
+     0.86
+    ],
+    "wins": 77,
+    "draws": 3,
+    "losses": 20
+   }
+  },
+  {
+   "iteration": 21,
+   "games": 10752,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.8591549295774648,
+    "value_mae": 0.49489774795533237
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.971830985915493,
+    "value_mae": 0.21390766613737885
+   },
+   "vs_alphabeta4": {
+    "score": 0.8,
+    "ci95": [
+     0.735,
+     0.865
+    ],
+    "wins": 77,
+    "draws": 6,
+    "losses": 17
+   }
+  },
+  {
+   "iteration": 26,
+   "games": 13312,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.8802816901408451,
+    "value_mae": 0.43173132642503764
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.9788732394366197,
+    "value_mae": 0.19173061278159337
+   },
+   "vs_alphabeta4": {
+    "score": 0.825,
+    "ci95": [
+     0.755,
+     0.89
+    ],
+    "wins": 81,
+    "draws": 3,
+    "losses": 16
+   }
+  },
+  {
+   "iteration": 30,
+   "games": 15360,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.8732394366197183,
+    "value_mae": 0.44654039839693044
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.9788732394366197,
+    "value_mae": 0.19054001097456882
+   },
+   "vs_alphabeta4": {
+    "score": 0.845,
+    "ci95": [
+     0.78,
+     0.905
+    ],
+    "wins": 84,
+    "draws": 1,
+    "losses": 15
+   }
+  },
+  {
+   "iteration": 34,
+   "games": 17408,
+   "raw": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.8661971830985915,
+    "value_mae": 0.43711960970155767
+   },
+   "search": {
+    "n": 295,
+    "n_decisive": 142,
+    "accuracy": 0.9788732394366197,
+    "value_mae": 0.18771028450485003
+   },
+   "vs_alphabeta4": {
+    "score": 0.825,
+    "ci95": [
+     0.76,
+     0.885
+    ],
+    "wins": 81,
+    "draws": 3,
+    "losses": 16
+   }
+  }
+ ],
+ "test_set": {
+  "ply 10-17": {
+   "n": 388,
+   "dropped_over_budget": 12,
+   "also_in_probe_set": 0
+  },
+  "ply 18-25": {
+   "n": 400,
+   "dropped_over_budget": 0,
+   "also_in_probe_set": 0
+  },
+  "ply 26-39": {
+   "n": 400,
+   "dropped_over_budget": 0,
+   "also_in_probe_set": 0
+  }
+ },
+ "solver_test": {
+  "random": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.4128155960370726
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.38945932539682543
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.38826530612244897
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.45750915750915755
+   }
+  },
+  "alphabeta-2": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.8976510067114094
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.8489583333333334
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.8979591836734694
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.9423076923076923
+   }
+  },
+  "alphabeta-4": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.9295302013422819
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.9010416666666666
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.9183673469387755
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.9663461538461539
+   }
+  },
+  "alphabeta-6": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.9395973154362416
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.9166666666666666
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.923469387755102
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.9759615384615384
+   }
+  },
+  "mcts-400": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.9446308724832215
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.9114583333333334
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.9591836734693877
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.9615384615384616
+   }
+  },
+  "mcts-1600": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.9614093959731543
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.9270833333333334
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.9744897959183674
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.9807692307692307
+   }
+  },
+  "raw": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.8590604026845637,
+    "value_mae": 0.4466616131026441
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.859375,
+    "value_mae": 0.41592432151923014
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.8418367346938775,
+    "value_mae": 0.44213701469969235
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.875,
+    "value_mae": 0.48100138434150724
+   }
+  },
+  "search-25": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.9362416107382551,
+    "value_mae": 0.25820690019194176
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.9322916666666666,
+    "value_mae": 0.2526809248242758
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.9132653061224489,
+    "value_mae": 0.2884383029822493
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.9615384615384616,
+    "value_mae": 0.2333356935082702
+   }
+  },
+  "search-100": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.959731543624161,
+    "value_mae": 0.20965797616237844
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.953125,
+    "value_mae": 0.22535126434984742
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.9540816326530612,
+    "value_mae": 0.24485432060435414
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.9711538461538461,
+    "value_mae": 0.1592391421785578
+   }
+  },
+  "search-400": {
+   "overall": {
+    "n": 1188,
+    "n_decisive": 596,
+    "accuracy": 0.9681208053691275,
+    "value_mae": 0.16750426206262295
+   },
+   "ply 10-17": {
+    "n": 388,
+    "n_decisive": 192,
+    "accuracy": 0.9583333333333334,
+    "value_mae": 0.20682688908514654
+   },
+   "ply 18-25": {
+    "n": 400,
+    "n_decisive": 196,
+    "accuracy": 0.9642857142857143,
+    "value_mae": 0.20072713915142232
+   },
+   "ply 26-39": {
+    "n": 400,
+    "n_decisive": 208,
+    "accuracy": 0.9807692307692307,
+    "value_mae": 0.09613843676197575
+   }
+  }
+ },
+ "value_mae_constant_predictor": 0.7474747474747475,
+ "matches": {
+  "raw": {
+   "random": {
+    "score": 0.99,
+    "ci95": [
+     0.975,
+     1.0
+    ],
+    "wins": 198,
+    "draws": 0,
+    "losses": 2
+   },
+   "alphabeta-2": {
+    "score": 0.66,
+    "ci95": [
+     0.6049375,
+     0.715
+    ],
+    "wins": 119,
+    "draws": 26,
+    "losses": 55
+   },
+   "alphabeta-4": {
+    "score": 0.61,
+    "ci95": [
+     0.55,
+     0.67
+    ],
+    "wins": 113,
+    "draws": 18,
+    "losses": 69
+   },
+   "alphabeta-6": {
+    "score": 0.6075,
+    "ci95": [
+     0.5475,
+     0.665
+    ],
+    "wins": 116,
+    "draws": 11,
+    "losses": 73
+   },
+   "mcts-100": {
+    "score": 0.7375,
+    "ci95": [
+     0.6825,
+     0.7925
+    ],
+    "wins": 144,
+    "draws": 7,
+    "losses": 49
+   },
+   "mcts-400": {
+    "score": 0.63,
+    "ci95": [
+     0.57,
+     0.69
+    ],
+    "wins": 125,
+    "draws": 2,
+    "losses": 73
+   },
+   "mcts-1600": {
+    "score": 0.5675,
+    "ci95": [
+     0.5,
+     0.6325
+    ],
+    "wins": 110,
+    "draws": 7,
+    "losses": 83
+   }
+  },
+  "search-100": {
+   "random": {
+    "score": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "wins": 200,
+    "draws": 0,
+    "losses": 0
+   },
+   "alphabeta-2": {
+    "score": 0.825,
+    "ci95": [
+     0.7775,
+     0.8725
+    ],
+    "wins": 158,
+    "draws": 14,
+    "losses": 28
+   },
+   "alphabeta-4": {
+    "score": 0.8525,
+    "ci95": [
+     0.805,
+     0.895
+    ],
+    "wins": 168,
+    "draws": 5,
+    "losses": 27
+   },
+   "alphabeta-6": {
+    "score": 0.82,
+    "ci95": [
+     0.7725,
+     0.865
+    ],
+    "wins": 160,
+    "draws": 8,
+    "losses": 32
+   },
+   "mcts-100": {
+    "score": 0.91,
+    "ci95": [
+     0.8675,
+     0.9475
+    ],
+    "wins": 181,
+    "draws": 2,
+    "losses": 17
+   },
+   "mcts-400": {
+    "score": 0.8575,
+    "ci95": [
+     0.81,
+     0.9025
+    ],
+    "wins": 169,
+    "draws": 5,
+    "losses": 26
+   },
+   "mcts-1600": {
+    "score": 0.79,
+    "ci95": [
+     0.7375,
+     0.84
+    ],
+    "wins": 156,
+    "draws": 4,
+    "losses": 40
+   }
+  },
+  "search-400": {
+   "random": {
+    "score": 1.0,
+    "ci95": [
+     1.0,
+     1.0
+    ],
+    "wins": 200,
+    "draws": 0,
+    "losses": 0
+   },
+   "alphabeta-2": {
+    "score": 0.9025,
+    "ci95": [
+     0.865,
+     0.935
+    ],
+    "wins": 173,
+    "draws": 15,
+    "losses": 12
+   },
+   "alphabeta-4": {
+    "score": 0.885,
+    "ci95": [
+     0.845,
+     0.9225
+    ],
+    "wins": 174,
+    "draws": 6,
+    "losses": 20
+   },
+   "alphabeta-6": {
+    "score": 0.8475,
+    "ci95": [
+     0.8,
+     0.89
+    ],
+    "wins": 165,
+    "draws": 9,
+    "losses": 26
+   },
+   "mcts-100": {
+    "score": 0.94,
+    "ci95": [
+     0.905,
+     0.97
+    ],
+    "wins": 188,
+    "draws": 0,
+    "losses": 12
+   },
+   "mcts-400": {
+    "score": 0.89,
+    "ci95": [
+     0.85,
+     0.9275
+    ],
+    "wins": 177,
+    "draws": 2,
+    "losses": 21
+   },
+   "mcts-1600": {
+    "score": 0.79,
+    "ci95": [
+     0.73,
+     0.845
+    ],
+    "wins": 158,
+    "draws": 0,
+    "losses": 42
+   }
+  }
+ },
+ "total_minutes": 231.88783340851467
+}

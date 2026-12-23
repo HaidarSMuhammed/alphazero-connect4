@@ -1,0 +1,274 @@
+[
+ {
+  "iteration": 1,
+  "games": 512,
+  "positions": 11893,
+  "policy_loss": 1.847645379401542,
+  "value_loss": 0.2360397873698054,
+  "minutes": 4.055935215950012
+ },
+ {
+  "iteration": 2,
+  "games": 1024,
+  "positions": 12927,
+  "policy_loss": 1.7355819228869767,
+  "value_loss": 0.20701141440453222,
+  "minutes": 8.417405192057291
+ },
+ {
+  "iteration": 3,
+  "games": 1536,
+  "positions": 13674,
+  "policy_loss": 1.6607415883194112,
+  "value_loss": 0.19535461669796508,
+  "minutes": 12.973073697090149
+ },
+ {
+  "iteration": 4,
+  "games": 2048,
+  "positions": 14291,
+  "policy_loss": 1.5435451531089475,
+  "value_loss": 0.1864833549132796,
+  "minutes": 17.770886154969535
+ },
+ {
+  "iteration": 5,
+  "games": 2560,
+  "positions": 14809,
+  "policy_loss": 1.4163389216253768,
+  "value_loss": 0.16718647438726383,
+  "minutes": 22.839953009287516
+ },
+ {
+  "iteration": 6,
+  "games": 3072,
+  "positions": 15621,
+  "policy_loss": 1.369668623951615,
+  "value_loss": 0.15558936129339407,
+  "minutes": 28.165441620349885
+ },
+ {
+  "iteration": 7,
+  "games": 3584,
+  "positions": 15521,
+  "policy_loss": 1.2943868267634684,
+  "value_loss": 0.15152425026474906,
+  "minutes": 33.472947522004446
+ },
+ {
+  "iteration": 8,
+  "games": 4096,
+  "positions": 15367,
+  "policy_loss": 1.2192746197183928,
+  "value_loss": 0.14130636981378,
+  "minutes": 38.74378262360891
+ },
+ {
+  "iteration": 9,
+  "games": 4608,
+  "positions": 15575,
+  "policy_loss": 1.2007831943378526,
+  "value_loss": 0.13502399485420297,
+  "minutes": 44.08427786429723
+ },
+ {
+  "iteration": 10,
+  "games": 5120,
+  "positions": 15397,
+  "policy_loss": 1.1683277467886606,
+  "value_loss": 0.13427321882918478,
+  "minutes": 49.299943804740906
+ },
+ {
+  "iteration": 11,
+  "games": 5632,
+  "positions": 15194,
+  "policy_loss": 1.1363881554784654,
+  "value_loss": 0.13394008014146788,
+  "minutes": 54.36089150508245
+ },
+ {
+  "iteration": 12,
+  "games": 6144,
+  "positions": 15794,
+  "policy_loss": 1.1251247864428575,
+  "value_loss": 0.13247555391332969,
+  "minutes": 59.72585163911184
+ },
+ {
+  "iteration": 13,
+  "games": 6656,
+  "positions": 15141,
+  "policy_loss": 1.1008794439041008,
+  "value_loss": 0.12864602612868203,
+  "minutes": 64.84260955254237
+ },
+ {
+  "iteration": 14,
+  "games": 7168,
+  "positions": 16465,
+  "policy_loss": 1.0761919749849964,
+  "value_loss": 0.12785174448318518,
+  "minutes": 70.27726519902548
+ },
+ {
+  "iteration": 15,
+  "games": 7680,
+  "positions": 16800,
+  "policy_loss": 1.0657132308901722,
+  "value_loss": 0.12234837371315666,
+  "minutes": 75.93206187884013
+ },
+ {
+  "iteration": 16,
+  "games": 8192,
+  "positions": 16636,
+  "policy_loss": 1.0381607565180215,
+  "value_loss": 0.1249570873023,
+  "minutes": 81.59225358168284
+ },
+ {
+  "iteration": 17,
+  "games": 8704,
+  "positions": 16350,
+  "policy_loss": 1.0263580941686443,
+  "value_loss": 0.12321092343213512,
+  "minutes": 87.61187627315522
+ },
+ {
+  "iteration": 18,
+  "games": 9216,
+  "positions": 16607,
+  "policy_loss": 1.0145219456274996,
+  "value_loss": 0.11902281167309256,
+  "minutes": 93.20694083770117
+ },
+ {
+  "iteration": 19,
+  "games": 9728,
+  "positions": 16621,
+  "policy_loss": 1.0029993973183355,
+  "value_loss": 0.11846729868512357,
+  "minutes": 98.83637710809708
+ },
+ {
+  "iteration": 20,
+  "games": 10240,
+  "positions": 16490,
+  "policy_loss": 0.9892859312810787,
+  "value_loss": 0.11823222681822015,
+  "minutes": 104.37946439981461
+ },
+ {
+  "iteration": 21,
+  "games": 10752,
+  "positions": 15652,
+  "policy_loss": 0.971649056331056,
+  "value_loss": 0.10932321376243576,
+  "minutes": 109.5793575445811
+ },
+ {
+  "iteration": 22,
+  "games": 11264,
+  "positions": 15679,
+  "policy_loss": 0.9655093172046004,
+  "value_loss": 0.11130947659372306,
+  "minutes": 114.78855469226838
+ },
+ {
+  "iteration": 23,
+  "games": 11776,
+  "positions": 16192,
+  "policy_loss": 0.96096835871459,
+  "value_loss": 0.11407537160536989,
+  "minutes": 120.29819577137629
+ },
+ {
+  "iteration": 24,
+  "games": 12288,
+  "positions": 16492,
+  "policy_loss": 0.9604216025497199,
+  "value_loss": 0.11041155622742983,
+  "minutes": 125.88118951718012
+ },
+ {
+  "iteration": 25,
+  "games": 12800,
+  "positions": 16424,
+  "policy_loss": 0.948567028157413,
+  "value_loss": 0.11099798578652553,
+  "minutes": 131.40010316371917
+ },
+ {
+  "iteration": 26,
+  "games": 13312,
+  "positions": 16631,
+  "policy_loss": 0.9538378441655958,
+  "value_loss": 0.10724637038919456,
+  "minutes": 136.75289411147435
+ },
+ {
+  "iteration": 27,
+  "games": 13824,
+  "positions": 16964,
+  "policy_loss": 0.9413122599979616,
+  "value_loss": 0.10604716876767717,
+  "minutes": 142.40121394395828
+ },
+ {
+  "iteration": 28,
+  "games": 14336,
+  "positions": 16547,
+  "policy_loss": 0.9351873598819556,
+  "value_loss": 0.10765023515090462,
+  "minutes": 147.80812533696493
+ },
+ {
+  "iteration": 29,
+  "games": 14848,
+  "positions": 15856,
+  "policy_loss": 0.9308269740598887,
+  "value_loss": 0.10273068039282131,
+  "minutes": 153.12130454381307
+ },
+ {
+  "iteration": 30,
+  "games": 15360,
+  "positions": 16213,
+  "policy_loss": 0.922555766322396,
+  "value_loss": 0.09747051886419063,
+  "minutes": 158.592626229922
+ },
+ {
+  "iteration": 31,
+  "games": 15872,
+  "positions": 16857,
+  "policy_loss": 0.9152541908474476,
+  "value_loss": 0.09261148197739297,
+  "minutes": 164.15503043731053
+ },
+ {
+  "iteration": 32,
+  "games": 16384,
+  "positions": 16449,
+  "policy_loss": 0.9163448198296217,
+  "value_loss": 0.08968620625567343,
+  "minutes": 169.62722500562668
+ },
+ {
+  "iteration": 33,
+  "games": 16896,
+  "positions": 15898,
+  "policy_loss": 0.9071128334729902,
+  "value_loss": 0.0871686221460902,
+  "minutes": 174.95566966136298
+ },
+ {
+  "iteration": 34,
+  "games": 17408,
+  "positions": 15777,
+  "policy_loss": 0.908061877741077,
+  "value_loss": 0.08600575431454473,
+  "minutes": 180.29066217343012
+ }
+]
